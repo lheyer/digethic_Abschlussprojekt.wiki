@@ -41,3 +41,15 @@ $`\kappa_{10}`$: wind speed (m/s) above the lake referenced to 10m height
 $`T_{s}`$: surface water temperature (K)
 
 $`T_{a}`$: air temperature (K)
+
+
+
+$`E`$ : slatent heat flux 
+
+```math
+E = - \rho_{a} C_{E} \ny \kappa_{10} \frac{\omega}{p}(e_{s} - e_{a})
+```
+
+$`C_{E}`$: bulk aerodynamic coefficient for latent heat transfer [Hicks 1972]
+
+$`C_{E}`$:
