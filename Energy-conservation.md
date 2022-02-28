@@ -12,24 +12,24 @@ $`R_{SW}`$ : Incoming short-wave radiation is affected mainly by latitude (solar
 
 **Outgoing fluxes**
 
-$`H`$ : sensible heat flux
+$`H`$ : sensible heat flux 
 
 ```math
 H = - \rho_{a} c_{a} C_{H} \kappa_{10} (T_{s} - T_{a})
 ```
-$`\rho_{a}`$: air density computed as:
+$`\rho_{a}`$: air density computed as (with p as air pressure (hPa) & r as water vapor mixing ratio (both derived from input drivers)):
 
 ```math
 \rho_{a} = 0.348 \frac{1+r}{1+1.61 r} \cdot \frac{p}{T_a}
 ```
 
 
-$`c_{a}`$:
+$`c_{a}`$: specific heat capacity of air (=1005)
 
-$`_{H}`$:
+$`C_{H}`$: bulk aerodynamic coefficient for sensible heat transfer [Hicks 1972]
 
-$`\kappa_{10}`$:
+$`\kappa_{10}`$: wind speed (m/s) above the lake referenced to 10m height
 
-$`T_{s}`$:
+$`T_{s}`$: surface water temperature (K)
 
-$`T_{a}`$:
+$`T_{a}`$: air temperature (K)
