@@ -62,4 +62,8 @@ $`e_s`$: saturation vapor pressure calculated as (linear formular [Tabata 1973])
 e_s = 10^{9.28603523 \frac{2322.37885}{T_s + 273.15}}
 ```
 
+$`e_a`$: vapor pressure calculated as (linear formular [Tabata 1973]):
 
+```math
+e_a = \frac{S_{RH} \cdot RH}{100} \cdot e_s
+```
