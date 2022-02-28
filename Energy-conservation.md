@@ -20,27 +20,26 @@ $`R_{SW}`$ : Incoming short-wave radiation is affected mainly by latitude (solar
 ***
 
 
->$`H`$ : sensible heat flux 
->
->```math
->H = - \rho_{a} c_{a} C_{H} \kappa_{10} (T_{s} - T_{a})
->```
->$`\rho_{a}`$: air density computed as (with p as air pressure (hPa) & r as water vapor mixing ratio (both derived from input drivers)):
+$`H`$ : sensible heat flux 
 
 ```math
-\rho_{a} = 0.348 \frac{1+r}{1+1.61 r} \cdot \frac{p}{T_a}
+H = - \rho_{a} c_{a} C_{H} \kappa_{10} (T_{s} - T_{a})
 ```
-
-
-$`c_{a}`$: specific heat capacity of air (=1005)
-
-$`C_{H}`$: bulk aerodynamic coefficient for sensible heat transfer [Hicks 1972]
-
-$`\kappa_{10}`$: wind speed (m/s) above the lake referenced to 10m height
-
-$`T_{s}`$: surface water temperature (K)
-
-$`T_{a}`$: air temperature (K)
+>$`\rho_{a}`$: air density computed as (with p as air pressure (hPa) & r as water vapor mixing ratio (both derived from input drivers)):
+>
+>```math
+>\rho_{a} = 0.348 \frac{1+r}{1+1.61 r} \cdot \frac{p}{T_a}
+>```
+>
+>$`c_{a}`$: specific heat capacity of air (=1005)
+>
+>$`C_{H}`$: bulk aerodynamic coefficient for sensible heat transfer [Hicks 1972]
+>
+>$`\kappa_{10}`$: wind speed (m/s) above the lake referenced to 10m height
+>
+>$`T_{s}`$: surface water temperature (K)
+>
+>$`T_{a}`$: air temperature (K)
 
 
 
