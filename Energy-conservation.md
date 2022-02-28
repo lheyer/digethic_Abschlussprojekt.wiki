@@ -17,7 +17,12 @@ $`H`$ : sensible heat flux
 ```math
 H = - \rho_{a} c_{a} C_{H} \kappa_{10} (T_{s} - T_{a})
 ```
-$`\rho_{a}`$:
+$`\rho_{a}`$: air density computed as:
+
+```math
+\rho_{a} = 0.348 \frac{1+r}{1+1.61 r} \cdot \frac{p}{T_a}
+```
+
 
 $`c_{a}`$:
 
