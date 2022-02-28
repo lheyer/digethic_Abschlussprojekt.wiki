@@ -47,9 +47,9 @@ $`T_{a}`$: air temperature (K)
 $`E`$ : slatent heat flux 
 
 ```math
-E = - \rho_{a} C_{E} \eta \kappa_{10} \frac{\omega}{p}(e_{s} - e_{a})
+E = - \rho_{a} C_{E} \nu \kappa_{10} \frac{\omega}{p}(e_{s} - e_{a})
 ```
 
 $`C_{E}`$: bulk aerodynamic coefficient for latent heat transfer [Hicks 1972]
 
-$`\eta`$: latent heat of vaporization ($`= 2.453 \cdot 10^{6}`$)
+$`\nu`$: latent heat of vaporization ($`= 2.453 \cdot 10^{6}`$)
