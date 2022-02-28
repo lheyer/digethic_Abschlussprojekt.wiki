@@ -49,25 +49,25 @@ $`E`$ : slatent heat flux
 E = - \rho_{a} C_{E} \nu \kappa_{10} \frac{\omega}{p}(e_{s} - e_{a})
 ```
 
-$`C_{E}`$: bulk aerodynamic coefficient for latent heat transfer [Hicks 1972]
-
-$`\nu`$: latent heat of vaporization ($`= 2.453 \cdot 10^{6}`$)
-
-$`\omega`$: ratio of molecular mass of water versus dry air (=0.622)
-
-$`e_s`$: saturation vapor pressure calculated as (linear formular [Tabata 1973]):
-
-```math
-e_s = 10^{9.28603523 \frac{2322.37885}{T_s + 273.15}}
-```
-
-$`e_a`$: vapor pressure calculated as (linear formular [Tabata 1973]):
-
-```math
-e_a = \frac{S_{RH} \cdot RH}{100} \cdot e_s
-```
-
-$`S_{RH}`$: relative humidity scaling factor (=1, obtained through calibrating GLM model)
-
-$`RH`$: relative humidity (included in input drivers)
+>$`C_{E}`$: bulk aerodynamic coefficient for latent heat transfer [Hicks 1972]
+>
+>$`\nu`$: latent heat of vaporization ($`= 2.453 \cdot 10^{6}`$)
+>
+>$`\omega`$: ratio of molecular mass of water versus dry air (=0.622)
+>
+>$`e_s`$: saturation vapor pressure calculated as (linear formular [Tabata 1973]):
+>
+>```math
+>e_s = 10^{9.28603523 \frac{2322.37885}{T_s + 273.15}}
+>```
+>
+>$`e_a`$: vapor pressure calculated as (linear formular [Tabata 1973]):
+>
+>```math
+>e_a = \frac{S_{RH} \cdot RH}{100} \cdot e_s
+>```
+>
+>$`S_{RH}`$: relative humidity scaling factor (=1, obtained through calibrating GLM model)
+>
+>$`RH`$: relative humidity (included in input drivers)
 
