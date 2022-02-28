@@ -18,8 +18,13 @@ $`H`$ : sensible heat flux
 H = - \rho_{a} c_{a} C_{H} \kappa_{10} (T_{s} - T_{a})
 ```
 $`\rho_{a}`$:
+
 $`c_{a}`$:
+
 $`_{H}`$:
+
 $`\kappa_{10}`$:
+
 $`T_{s}`$:
+
 $`T_{a}`$:
