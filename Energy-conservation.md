@@ -67,3 +67,8 @@ $`e_a`$: vapor pressure calculated as (linear formular [Tabata 1973]):
 ```math
 e_a = \frac{S_{RH} \cdot RH}{100} \cdot e_s
 ```
+
+$`S_{RH}`$: relative humidity scaling factor (=1, obtained through calibrating GLM model)
+
+$`RH`$: relative humidity (included in input drivers)
+
