@@ -71,3 +71,11 @@ E = - \rho_{a} C_{E} \nu \kappa_{10} \frac{\omega}{p}(e_{s} - e_{a})
 >
 >$`RH`$: relative humidity (included in input drivers)
 
+$`R_{LWout}`$: back radiation calculated as:
+
+```math
+R_{LWout} = \epsilon_s \delta T⁴_s
+```
+>$`\epsilon_s`$: emissivity of the water surface (=0.97)
+>
+>$`\delta`$: Stefan-Boltzmann constant (=5.6697e-8 \frac{W}{m² K⁴}
