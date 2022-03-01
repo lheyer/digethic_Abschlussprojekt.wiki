@@ -1,0 +1,1 @@
+* X. Jia, J. Willard, A. Karpatne, J.S. Read, J.A. Zwart, M. Steinbach, V. Kumar; Physics-Guided Machine Learning for Scientific Discovery: An Application in Simulation Lake Temperature Profiles; ACM Transactions on Data Science, Vol 2, No. 3, Article 20; May 2021
