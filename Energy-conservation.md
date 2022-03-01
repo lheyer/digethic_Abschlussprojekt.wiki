@@ -1,9 +1,13 @@
 
 ### Energy fluxes
+All below ignoring smaller flux terms that usually would go into the calculation in physics-based simulation models as for example sediment heat flux and advected energy from surface inflows and groundwater.
 
 ```math
 \Delta U_{t} = R_{SW} (1-\alpha_{SW}) + R_{LWin} (1-\alpha_{LW}) - R_{LWout} - E - H
 ```
+>$`\alpha_{SW}`$ : short-wave albedo (fraction of short-wave energy reflected by the lake surface)
+>
+>$`\alpha_{LW}`$ : long-wave albedo
 
 **Incoming fluxes**
 
