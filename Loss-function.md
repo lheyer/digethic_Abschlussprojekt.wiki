@@ -2,9 +2,6 @@
 
 ```math
 
-L = L_{MSE} + L_{EC}
+L = L_{MSE} + L_{EC} = \frac{1}{D \cdot N_{depths}} \sum_{i=1,j=1}^{D,N_{depths}} \left(T_{i,j} - \hat{T_{i,j}} \right)² 
 ```
 
-```math
-\Delta U_{t} = R_{SW} (1-\alpha_{SW}) + R_{LWin} (1-\alpha_{LW}) - R_{LWout} - E - H
-```
