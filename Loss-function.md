@@ -3,7 +3,7 @@ The loss function applied to the training regime is given by:
 
 ```math
 
-L = L_{MSE} + L_{EC} = \frac{1}{D \cdot N_{depths}} \sum_{i=1}^{D} \sum_{j=1}^{N_{depths}} \left(T_{i,j} - \hat{T}_{i,j} \right)² + \frac{1}{D_{ice\_free}} \sum_{i \in D_{ice\_free}} ReLU(| \Delta U_{i} - F |) - \tau_{EC}
+L = L_{MSE} + \lambda_{EC} L_{EC} = \frac{1}{D \cdot N_{depths}} \sum_{i=1}^{D} \sum_{j=1}^{N_{depths}} \left(T_{i,j} - \hat{T}_{i,j} \right)² + \lambda_{EC} \frac{1}{D_{ice\_free}} \sum_{i \in D_{ice\_free}} ReLU(| \Delta U_{i} - F |) - \tau_{EC}
 ```
 
 $`D`$ is a notation for days, $`D_{ice\_free}`$ labels the days when the lake was not covered with ice.
