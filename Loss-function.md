@@ -7,5 +7,6 @@ L = L_{MSE} + L_{EC} = \frac{1}{D \cdot N_{depths}} \sum_{i=1}^{D} \sum_{j=1}^{N
 ```
 
 $`D`$ is a notation for days, $`D_{ice\_free}`$ labels the days when the lake was not covered with ice.
-$`N_{depths}`$ is the number of depths being available (not NaNs in the labels).
-$`\Delta U_{i}`$ is the Energy fluctuation from the previous to thepresent day and explained in detail in [Energy conservation](https://github.com/lheyer/digethic_Abschlussprojekt/wiki/Energy-conservation).
+
+$`N_{depths}`$ is the number of depths being available (not NaNs) in the labels.
+
