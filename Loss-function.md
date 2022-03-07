@@ -12,5 +12,5 @@ $`N_{depths}`$ is the number of depths being available (not NaNs) in the labels.
 
 $`\Delta U_{i}`$ is the sensible heat calculated from predicted temperatures of 2 consecutive days.
 
-$`F`$ are the fluctuations calculated from the meteorological variables (features) that lead to the changes of the temperatures in the lake. F should approximately correspond to $`\Delta U`$ (see [Energy conservation](https://github.com/lheyer/digethic_Abschlussprojekt/wiki/Energy-conservation)).
+$`F`$ are the fluctuations calculated from the meteorological variables (features) that lead to the changes of the temperatures in the lake. F should approximately correspond to $`\Delta U_{i}`$ if energy conservation holds (see [Energy conservation](https://github.com/lheyer/digethic_Abschlussprojekt/wiki/Energy-conservation)).
 
