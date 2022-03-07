@@ -7,7 +7,7 @@ L = L_{MSE} + \lambda_{EC} L_{EC} = \frac{1}{D \cdot N_{depths}} \sum_{i=1}^{D} 
 ```
 $`L_{MSE}`$ is the data loss term (supervised loss) and $`\lambda_{EC} L_{EC}`$ the unsupervised energy conservation loss term.
 
->$`$`D`$ is a notation for days, $`D_{ice\_free}`$ labels the days when the lake was not covered with ice.
+>$`D`$ is a notation for days, $`D_{ice\_free}`$ labels the days when the lake was not covered with ice.
 >
 >$`N_{depths}`$ is the number of $`D`$ is a notation for days, $`D_{ice\_free}`$ labels the days when the lake was not covered with ice.
 >
