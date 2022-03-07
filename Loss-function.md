@@ -7,4 +7,4 @@ L = L_{MSE} + L_{EC} = \frac{1}{D \cdot N_{depths}} \sum_{i=1}^{D} \sum_{j=1}^{N
 ```
 
 
-$\Delta U_{i}$ is the Energy fluctuation from the previous to thepresent day and explained in detail in [Energy conservation](https://github.com/lheyer/digethic_Abschlussprojekt/wiki/Energy-conservation)
+$`\Delta U_{i}`$ is the Energy fluctuation from the previous to thepresent day and explained in detail in [Energy conservation](https://github.com/lheyer/digethic_Abschlussprojekt/wiki/Energy-conservation)
